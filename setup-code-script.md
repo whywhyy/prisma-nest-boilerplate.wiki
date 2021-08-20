@@ -6,8 +6,11 @@
 # for with git
 (add github repository - boilerplate)
 
-.nvmrc 추가 node 버전참고
+nvm use 14.17.5
 nest new boilerplate
+cd boilerplate
+.nvmrc (node 현재 버전 - 14.17.5) 
+
 
 (git config --local user.name ~ )
 (git config --local user.email ~ )
@@ -25,12 +28,13 @@ git push origin main ~
 
 ```bash
 # for just local
-.nvmrc 추가 node 버전참고
+nvm use 14.17.5
 
-## 
-nvm use
 # npm i -g @nestjs/cli
 nest new boilerplate
-
+cd boilerplate
+# ---
+.nvmrc (node 현재 버전 - 14.17.5) 
+nvm use
 
 ```
