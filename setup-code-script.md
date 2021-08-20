@@ -46,6 +46,7 @@ nvm use
 ```bash
 npm install prisma --save-dev
 npx prisma init
+# npm install @prisma/client # may be installed db-push
 
 npm install -D dotenv-cli
 # add script 
