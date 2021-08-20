@@ -73,6 +73,8 @@ npm install -D dotenv-cli
 # npm run test:local
 # # #  
 
+
+# https://www.prisma.io/nestjs
 ```
 
 
