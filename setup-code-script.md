@@ -2,6 +2,8 @@
 <summary>github</summary>
 <div markdown="1">
 
+---
+
 ```bash
 # for with git
 (add github repository - boilerplate)
@@ -21,10 +23,12 @@ cd boilerplate
 git push origin main ~
 ```
 
-
 </div>
 </details>
 
+---
+
+### start - new nest project
 
 ```bash
 # for just local
@@ -36,5 +40,40 @@ cd boilerplate
 # ---
 .nvmrc (node 현재 버전 - 14.17.5) 
 nvm use
+```
+
+### prisma - setting
+```bash
+npm install prisma --save-dev
+npx prisma init
+
+npm install -D dotenv-cli
+# add script 
+"generate": "prisma generate --schema ./prisma/schema.prisma",
+"db-push:local": "dotenv -e ./dotenv/local.env -- prisma db push",
+"test:local": "dotenv -e ./dotenv/local.env -- jest --detectOpenHandles --forceExit --runInBand",
+
+# # /dotenv/local.env
+# SCHEMA_NAME = 'localschema'
+# DATABASE_URL="postgresql://tosswebauto:tosswebauto@localhost:5432/tosswebauto?schema=${SCHEMA_NAME}"
+# 
+
+# # # # # #
+# README.md 
+# //setup 
+# docker run --name tosswebauto -e POSTGRES_USER=tosswebauto -e POSTGRES_PASSWORD=tosswebauto -e POSTGRES_DB=tosswebauto -p 5432:5432 -d postgres:11.9
+# #
+# // start
+# npm install
+# npm run db-push:local
+# npm run start
+# # # # #
+# // test 
+# npm run test:local
+# # #  
 
 ```
+
+
+
+
