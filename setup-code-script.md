@@ -50,6 +50,7 @@ npx prisma init
 
 npm install -D dotenv-cli
 # add script 
+"start:dev:local": "dotenv -e ./dotenv/local.env -- nest start --watch",
 "generate": "prisma generate --schema ./prisma/schema.prisma",
 "db-push:local": "dotenv -e ./dotenv/local.env -- prisma db push",
 "test:local": "dotenv -e ./dotenv/local.env -- jest --detectOpenHandles --forceExit --runInBand",
